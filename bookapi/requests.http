@@ -1,0 +1,23 @@
+### GET request to example server
+GET http://localhost:8080/api/books
+
+###
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "Lord Of The Rings",
+  "author": "JRR Tokein"
+}
+
+###
+GET http://localhost:8080/api/books/1
+
+###
+PUT http://localhost:8080/api/books/1
+Content-Type: application/json
+
+{
+  "title": "Lord of the Rings: The Fellowship of the Ring",
+  "author": "JRR Tolkein"
+}
